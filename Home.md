@@ -8,7 +8,6 @@ build
 ```
 cd docs
 make html
-rm build/html/.buildinfo.bak
 ```
 copy to gh-pages branch clone
 ```
