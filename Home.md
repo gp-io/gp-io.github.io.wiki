@@ -1,12 +1,21 @@
 # gp-io.github.io
 
+assume working folders
+```
+$ tree -d -L 1
+.
+├── ghp.gpio.io
+├── gpio.io
+└── venv
+```
+
 enter venv with sphinx
 ```
 source venv/bin/activate
 ```
 build
 ```
-cd docs
+cd gpio.io/docs
 make html
 ```
 copy to gh-pages branch clone
